@@ -1,0 +1,3 @@
+[wsl2]
+memory=28GB
+swap=48GB

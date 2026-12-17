@@ -1,0 +1,36 @@
+START 12/16/2026 13:58:40
+=== final lake build (confirms everything up to date) 12/16/2026 16:01:42
+  [apply] field_simp
+ΓÜá [9833/9843] Replayed New.Selmer.FitTwistsExist
+warning: src/New/Selmer/FitTwistsExist.lean:48:49: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  prod_le_prod'╠╡
+ΓÜá [9834/9843] Replayed New.Rows.MemberOrthogonality
+warning: src/New/Rows/MemberOrthogonality.lean:138:28: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+ΓÜá [9837/9843] Replayed New.Rows.ComparisonForms
+warning: src/New/Rows/ComparisonForms.lean:158:91: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (9843 jobs).
+BUILD EXIT 0
+=== PrintAxioms 12/16/2026 16:05:15
+'riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'riemannZeta_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_ne_zero_of_half_lt_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_eq_zero_re_of_isPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Check.lean (RiemannHypothesis definition) 12/16/2026 16:05:47
+def RiemannHypothesis : Prop :=
+ΓêÇ (s : Γäé), riemannZeta s = 0 ΓåÆ (┬¼Γêâ n, s = -2 * (Γåæn + 1)) ΓåÆ s Γëá 1 ΓåÆ s.re = 1 / 2
+riemannHypothesis : RiemannHypothesis
+theorem riemannHypothesis : RiemannHypothesis :=
+New.zeta_zeros_on_line New.grh
+def riemannZeta : Γäé ΓåÆ Γäé :=
+HurwitzZeta.hurwitzZetaEven 0
+'riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== leanchecker --fresh Main (replays Main and all its dependencies from scratch) 12/16/2026 16:06:19
+LEANCHECKER EXIT 0
+DONE 12/16/2026 17:28:10

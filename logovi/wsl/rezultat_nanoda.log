@@ -1,0 +1,40 @@
+theorem riemannHypothesis : RiemannHypothesis := _
+
+theorem riemannZeta_eq_zero_re : RiemannZetaZerosOnLine := _
+
+theorem LFunction_ne_zero_of_half_lt_re : DirichletLNonvanishingRightOfHalf := _
+
+theorem LFunction_eq_zero_re : DirichletLZerosOnLine := _
+
+theorem LFunction_eq_zero_re_of_isPrimitive : PrimitiveDirichletLZerosOnLine := _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 209639 declarations with no errors
+	Command being timed: "target/release/nanoda_bin ~/nk/nanoda.json"
+	User time (seconds): 1676.40
+	System time (seconds): 20.60
+	Percent of CPU this job got: 357%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:54.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7746040
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 2580130
+	Voluntary context switches: 245
+	Involuntary context switches: 1585
+	Swaps: 0
+	File system inputs: 168
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

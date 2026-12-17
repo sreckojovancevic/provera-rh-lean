@@ -1,0 +1,19 @@
+[12:50:31] Instaliram sistemske pakete, elan, rust
+[12:50:50] Kopiram projekat u WSL (bez .lake) i gradim (Mathlib iz kesa)
+[12:59:25] Instaliram sistemske pakete, elan, rust
+[12:59:28] Kopiram projekat u WSL (bez .lake) i gradim (Mathlib iz kesa)
+[14:30:42] Gradim lean4export za v4.35.0
+[14:30:44] lean4export tag v4.35.0
+[14:30:54] Izvozim okruzenje (samo zavisnosti 5 teorema) u ~/nk/main.export
+-rw-r--r-- 1 user user 4.9G Dec 17 14:36 ~/nk/main.export
+e4e38359ab72d85b9ac058c768ca98c20b0538c9c99e23998e8748fa64b8297a  ~/nk/main.export
+[14:37:10] Gradim nanoda_lib
+nanoda commit 7aa17cf Mon Nov 30 02:45:53 2026 -0800
+[14:38:20] Gradim nanoda_lib
+nanoda commit 7aa17cf Mon Nov 30 02:45:53 2026 -0800
+[14:38:21] Pokrecem target/release/nanoda_bin (ovo traje)
+[14:47:26] nanoda ZAVRSIO bez greske. Vidi /mnt/e/ALA/wsl/rezultat_nanoda.log
+[14:49:09] Gradim nanoda_lib
+nanoda commit 7aa17cf Mon Nov 30 02:45:53 2026 -0800
+[14:49:09] Pokrecem target/release/nanoda_bin (ovo traje)
+[14:57:03] nanoda ZAVRSIO bez greske. Vidi /mnt/e/ALA/wsl/rezultat_nanoda.log
