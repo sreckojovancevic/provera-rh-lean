@@ -75,6 +75,12 @@ i `Main.lean`. Pregled izvornog koda nije našao `sorry`, `axiom`, `native_decid
   niti recenzija argumenta.
 - Puna verzija projekta (`grh`, ~175k fajlova) i alat `lake comparator` nisu pokretani
   ovde (traže ~64–100 GB RAM).
+- Ljudska (matematička) provera argumenta red po red, prema mojim saznanjima,
+  nije završena do decembra 2026. Nezavisni matematičari ocenjuju da je dokaz
+  gotovo sigurno tačan ([Scientific American](https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/)).
+  Kritike da kod prolazi proveru, ali je namerno teško čitljiv, odnose se na
+  novije Alpögeove dokaze (abc), a ne na ovaj RH dokaz
+  ([OfficeChai](https://officechai.com/ai/anti-scientific-behaviour-levent-alpoges-newer-math-proofs-compile-but-are-obfuscated-say-mathematicians/)).
 
 ## Kako ponoviti
 
