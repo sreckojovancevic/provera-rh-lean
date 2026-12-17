@@ -95,3 +95,7 @@ bash wsl/nezavisni_kernel.sh          # svi koraci: alati, projekat, export, nan
 Napomena: `logovi/windows/results.log` je zapisan iz PowerShell-a pa su neki
 Unicode znakovi (∀, ℂ, ⚠) pokvareni u ispisu; sadržaj je inače netaknut.
 Veliki fajlovi (TSV/CSV/JSON grafova od 50–120 MB, export od 4.9 GB) nisu uključeni.
+
+## Licenca
+
+MIT, vidi [`LICENSE`](LICENSE). Provereni projekat `grh-lean` ima sopstvenu licencu.
